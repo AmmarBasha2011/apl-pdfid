@@ -1,0 +1,20 @@
+{
+  "name": "pdfid",
+  "package": "pdfid",
+  "version": "1.0.0",
+  "title": "مكتبة pdfid — مكتبة pdfid للغة APL للغة APL",
+  "description": "مكتبة pdfid للغة APL. كلمات عربية للغة APL تلف حزمة pdfid.",
+  "entry": "pdfid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdfid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdfid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdfid"
+}
